@@ -3,7 +3,7 @@ fn main() {
     let x = 5; 
     /*Multiline Comments
     or Block Comments 
-    over several lines */
+    over several lines while /// is for doc comment, will do in next modules*/
     println!("{x}");
 }
 
