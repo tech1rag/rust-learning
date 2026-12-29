@@ -1,6 +1,6 @@
 fn main() {
     let name = "Ferris";
-    println!("Hello, {nme}!");
+    println!("Hello, {name}!"); // error fixed from {nme} to {name}
 }
 
 /* Output: 
